@@ -1,0 +1,7 @@
+release/
+*.pro.user
+debug/
+release/
+*.pro.user
+*.vcxproj.user
+*.sln
